@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="uz" data-theme="light">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MOBILE WORLD — Premium Smartphone Store</title>
+    <link rel="stylesheet" href="style.css">
+    <!-- Inter & Plus Jakarta Sans shriftlari -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <!-- Boxicons ikonkalari -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Yuqori navigatsiya paneli (Glassmorphism) -->
+    <header class="navbar" id="navbar">
+        <div class="container nav-container">
+            <a href="#home" class="logo">
+                <i class='bx bxs-devices'></i>
+                <span>MOBILE<strong>WORLD</strong></span>
+            </a>
+
+            <nav class="nav-links" id="navLinks">
+                <a href="#home" class="nav-link active">Home</a>
+                <a href="#smartphones" class="nav-link">Smartphones</a>
+                <a href="#brands" class="nav-link">Brands</a>
+                <a href="#accessories" class="nav-link">Accessories</a>
+                <a href="#offers" class="nav-link">Offers</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </nav>
+
+            <div class="nav-actions">
+                <!-- Jonli qidiruv -->
+                <div class="search-box">
+                    <i class='bx bx-search'></i>
+                    <input type="text" id="liveSearchInput" placeholder="Model, brend yoki protsessor...">
+                    <button id="clearSearchBtn" class="clear-search" title="Tozalash"><i class='bx bx-x'></i></button>
+                </div>
+
+                <!-- Taqqoslash tugmasi -->
+                <button class="icon-btn" id="openCompareBtn" title="Telefonlarni taqqoslash">
+                    <i class='bx bx-git-compare'></i>
+                    <span class="badge" id="compareCount">0</span>
+                </button>
+
+                <!-- Savatcha tugmasi -->
+                <button class="icon-btn" id="openCartBtn" title="Savatcha">
+                    <i class='bx bx-shopping-bag'></i>
+                    <span class="badge" id="cartCount">0</span>
+                </button>
+
+                <!-- Dark / Light Mode tugmasi -->
+                <button class="icon-btn" id="themeToggleBtn" title="Mavzuni o'zgartirish">
+                    <i class='bx bx-moon' id="themeIcon"></i>
+                </button>
+
+                <!-- Mobil menyu tugmasi -->
+                <button class="icon-btn mobile-menu-btn" id="mobileMenuBtn">
+                    <i class='bx bx-menu'></i>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <!-- Hero Bo'limi -->
+    <section class="hero" id="home">
+        <div class="container hero-grid">
+            <div class="hero-content">
+                <span class="hero-badge">Yangi Avlod Texnologiyasi • 2026</span>
+                <h1>Kelajak smartfonlari <br><span>Mobile World</span>’da.</h1>
+                <p>iPhone 16 Pro Max, Galaxy S25 Ultra, Xiaomi 15 Pro va 200 dan ortiq flagman modellar rasmiy kafolat hamda tezkor yetkazib berish bilan.</p>
+                <div class="hero-buttons">
+                    <a href="#smartphones" class="btn btn-primary">Katalogni ko‘rish <i class='bx bx-right-arrow-alt'></i></a>
+                    <a href="#offers" class="btn btn-secondary">Maxsus chegirmalar</a>
+                </div>
+                <div class="hero-stats">
+                    <div class="stat-item">
+                        <h3>200+</h3>
+                        <p>Smartfon modellari</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>100%</h3>
+                        <p>Original kafolat</p>
+                    </div>
+                    <div class="stat-item">
+                        <h3>24/7</h3>
+                        <p>Tezkor yetkazib berish</p>
+                    </div>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <div class="hero-card-glow"></div>
+                <img src="https://images.unsplash.com/photo-1695048133142-1a20484d2569?auto=format&fit=crop&w=900&q=85" 
+                     alt="Flagman Smartfon" 
+                     onerror="this.src='https://placehold.co/600x700/1d1d1f/ffffff?text=MOBILE+WORLD+FLAGSHIP'">
+                <div class="floating-spec">
+                    <i class='bx bxs-chip'></i>
+                    <div>
+                        <strong>A18 Pro & Snapdragon 8 Elite</strong>
+                        <span>Maksimal unumdorlik</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Brendlar bo'limi -->
+    <section class="brands-section" id="brands">
+        <div class="container">
+            <div class="section-header">
+                <h2>Rasmiy Brendlar</h2>
+                <p>O‘zingiz yoqtirgan brendni tanlang va modellarni saralang</p>
+            </div>
+            <div class="brands-grid" id="brandsContainer">
+                <button class="brand-pill active" data-brand="all">Barchasi (200)</button>
+                <button class="brand-pill" data-brand="Apple">Apple iPhone</button>
+                <button class="brand-pill" data-brand="Samsung">Samsung</button>
+                <button class="brand-pill" data-brand="Xiaomi">Xiaomi</button>
+                <button class="brand-pill" data-brand="Redmi">Redmi</button>
+                <button class="brand-pill" data-brand="Honor">Honor</button>
+                <button class="brand-pill" data-brand="Google Pixel">Google Pixel</button>
+                <button class="brand-pill" data-brand="OnePlus">OnePlus</button>
+                <button class="brand-pill" data-brand="Nothing">Nothing</button>
+                <button class="brand-pill" data-brand="ASUS">ASUS ROG</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Chegirmalar va Bestsellerlar banneri -->
+    <section class="offers-section" id="offers">
+        <div class="container">
+            <div class="offers-grid">
+                <div class="offer-card offer-dark">
+                    <div class="offer-text">
+                        <span class="tag tag-gold">BESTSELLER</span>
+                        <h3>iPhone 16 Pro Max Titanium</h3>
+                        <p>256GB / 512GB / 1TB • Kamera boshqaruv tugmasi va A18 Pro chipi.</p>
+                        <button class="btn btn-light filter-shortcut" data-filter-type="bestseller">Bestsellerlarni ko‘rish</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1726587912121-ea21fcc57ff8?auto=format&fit=crop&w=500&q=80" 
+                         alt="iPhone 16 Pro Max"
+                         onerror="this.src='https://placehold.co/300x300/111/fff?text=iPhone+16+Pro'">
+                </div>
+
+                <div class="offer-card offer-blue">
+                    <div class="offer-text">
+                        <span class="tag tag-red">-20% GACHA CHEGIRMA</span>
+                        <h3>Haftalik Super Takliflar</h3>
+                        <p>Samsung Galaxy S24 Ultra, Xiaomi 14 Ultra va Google Pixel 9 Pro modellariga maxsus narxlar.</p>
+                        <button class="btn btn-primary filter-shortcut" data-filter-type="discount">Chegirmalarni ko‘rish</button>
+                    </div>
+                    <img src="https://images.unsplash.com/photo-1610945415295-d9bbf067e59c?auto=format&fit=crop&w=500&q=80" 
+                         alt="Galaxy Ultra"
+                         onerror="this.src='https://placehold.co/300x300/0071e3/fff?text=Galaxy+Ultra'">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Asosiy Smartfonlar Katalogi va Filtrlar -->
+    <section class="catalog-section" id="smartphones">
+        <div class="container">
+            <div class="catalog-header">
+                <div>
+                    <h2>Smartfonlar Katalogi</h2>
+                    <p id="resultsCounter">200 ta smartfon topildi</p>
+                </div>
+
+                <!-- Filtrlar paneli -->
+                <div class="filters-bar">
+                    <div class="filter-group">
+                        <label for="brandFilter">Brend:</label>
+                        <select id="brandFilter">
+                            <option value="all">Barcha brendlar</option>
+                            <option value="Apple">Apple (iPhone)</option>
+                            <option value="Samsung">Samsung</option>
+                            <option value="Xiaomi">Xiaomi</option>
+                            <option value="Redmi">Redmi</option>
+                            <option value="Honor">Honor</option>
+                            <option value="Google Pixel">Google Pixel</option>
+                            <option value="OnePlus">OnePlus</option>
+                            <option value="Nothing">Nothing</option>
+                            <option value="ASUS">ASUS</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="storageFilter">Xotira:</label>
+                        <select id="storageFilter">
+                            <option value="all">Barcha xotira</option>
+                            <option value="128GB">128 GB</option>
+                            <option value="256GB">256 GB</option>
+                            <option value="512GB">512 GB</option>
+                            <option value="1TB">1 TB</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="priceFilter">Narx oralig‘i:</label>
+                        <select id="priceFilter">
+                            <option value="all">Barcha narxlar</option>
+                            <option value="0-400">$400 gacha</option>
+                            <option value="400-800">$400 — $800</option>
+                            <option value="800-1200">$800 — $1,200</option>
+                            <option value="1200-3000">$1,200 dan yuqori</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="tagFilter">Toifa:</label>
+                        <select id="tagFilter">
+                            <option value="all">Barchasi</option>
+                            <option value="bestseller">Bestsellerlar</option>
+                            <option value="discount">Chegirmadagilar</option>
+                        </select>
+                    </div>
+
+                    <div class="filter-group">
+                        <label for="sortFilter">Saralash:</label>
+                        <select id="sortFilter">
+                            <option value="default">Tavsiya etilgan</option>
+                            <option value="price-asc">Arzonroqdan qimmatga</option>
+                            <option value="price-desc">Qimmatroqdan arzonga</option>
+                            <option value="name-asc">Nomi bo‘yicha (A-Z)</option>
+                        </select>
+                    </div>
+
+                    <button id="resetFiltersBtn" class="btn-reset" title="Filtrlarni tozalash">
+                        <i class='bx bx-refresh'></i> Tozalash
+                    </button>
+                </div>
+            </div>
+
+            <!-- Mahsulotlar Grid -->
+            <div class="products-grid" id="productsGrid">
+                <!-- JS orqali 200 ta mahsulot yuklanadi -->
+            </div>
+
+            <!-- Ko'proq yuklash / Sahifalash -->
+            <div class="pagination-wrapper" id="paginationWrapper">
+                <button id="loadMoreBtn" class="btn btn-secondary">Yana ko‘rsatish (20 ta)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Aksessuarlar bo'limi -->
+    <section class="accessories-section" id="accessories">
+        <div class="container">
+            <div class="section-header">
+                <h2>Original Aksessuarlar</h2>
+                <p>Smartfoningiz imkoniyatlarini kengaytiruvchi premium qurilmalar</p>
+            </div>
+            <div class="accessories-grid" id="accessoriesGrid">
+                <!-- JS orqali aksessuarlar qo'shiladi -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Aloqa va Footer -->
+    <footer class="footer" id="contact">
+        <div class="container footer-grid">
+            <div class="footer-brand">
+                <a href="#home" class="logo">
+                    <i class='bx bxs-devices'></i>
+                    <span>MOBILE<strong>WORLD</strong></span>
+                </a>
+                <p>O‘zbekistondagi eng yirik premium smartfonlar va original gadjetlar onlayn do‘koni. Barcha mahsulotlar IMEI ro‘yxatidan o‘tgan va 1 yillik rasmiy kafolatga ega.</p>
+                <div class="social-links">
+                    <a href="#"><i class='bx bxl-telegram'></i></a>
+                    <a href="#"><i class='bx bxl-instagram'></i></a>
+                    <a href="#"><i class='bx bxl-youtube'></i></a>
+                </div>
+            </div>
+
+            <div class="footer-links">
+                <h4>Bo‘limlar</h4>
+                <a href="#home">Bosh sahifa</a>
+                <a href="#smartphones">Smartfonlar (200)</a>
+                <a href="#brands">Brendlar</a>
+                <a href="#accessories">Aksessuarlar</a>
+                <a href="#offers">Chegirmalar</a>
+            </div>
+
+            <div class="footer-links">
+                <h4>Mijozlar uchun</h4>
+                <a href="#smartphones">Muddatli to‘lov (0-0-12)</a>
+                <a href="#smartphones">Trade-In xizmati</a>
+                <a href="#smartphones">Kafolat shartlari</a>
+                <a href="#smartphones">Yetkazib berish xizmati</a>
+            </div>
+
+            <div class="footer-contact">
+                <h4>Biz bilan bog‘lanish</h4>
+                <p><i class='bx bx-map'></i> Toshkent sh., Amir Temur shoh ko‘chasi, 108</p>
+                <p><i class='bx bx-phone'></i> +998 (71) 200-99-00</p>
+                <p><i class='bx bx-envelope'></i> info@mobileworld.uz</p>
+                <p><i class='bx bx-time'></i> Har kuni: 09:00 — 22:00</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2026 MOBILE WORLD. Barcha huquqlar himoyalangan.</p>
+        </div>
+    </footer>
+
+    <!-- 1. Mahsulot Batafsil Modal Oynasi -->
+    <div class="modal-overlay" id="productModal">
+        <div class="modal-card modal-lg">
+            <button class="modal-close" id="closeProductModal"><i class='bx bx-x'></i></button>
+            <div class="modal-product-body" id="productModalContent">
+                <!-- JS orqali to'ldiriladi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- 2. Savatcha (Cart) Drawer Oynasi -->
+    <div class="drawer-overlay" id="cartDrawer">
+        <div class="drawer-panel">
+            <div class="drawer-header">
+                <h3><i class='bx bx-shopping-bag'></i> Savatchangiz</h3>
+                <button class="modal-close" id="closeCartBtn"><i class='bx bx-x'></i></button>
+            </div>
+            <div class="drawer-body" id="cartItemsContainer">
+                <!-- Savatcha mahsulotlari -->
+            </div>
+            <div class="drawer-footer">
+                <div class="cart-summary-row">
+                    <span>Jami mahsulotlar:</span>
+                    <strong id="cartTotalQty">0 dona</strong>
+                </div>
+                <div class="cart-summary-row total-price-row">
+                    <span>Umumiy summa:</span>
+                    <strong id="cartTotalPrice">$0</strong>
+                </div>
+                <button class="btn btn-primary btn-block" id="proceedCheckoutBtn" disabled>
+                    Buyurtma berish <i class='bx bx-check-circle'></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <!-- 3. Buyurtma Berish (Checkout) Modal Oynasi -->
+    <div class="modal-overlay" id="checkoutModal">
+        <div class="modal-card modal-md">
+            <button class="modal-close" id="closeCheckoutModal"><i class='bx bx-x'></i></button>
+            <div class="checkout-container">
+                <h2>Buyurtmani rasmiylashtirish</h2>
+                <p class="subtitle">Ma'lumotlaringizni kiriting, operatorimiz 5 daqiqada bog‘lanadi.</p>
+                
+                <div class="checkout-order-preview" id="checkoutSummaryBox"></div>
+
+                <form id="checkoutForm">
+                    <div class="form-group">
+                        <label>Ism va familiyangiz *</label>
+                        <input type="text" id="custName" required placeholder="Masalan: Jasur Karimov">
+                    </div>
+                    <div class="form-group">
+                        <label>Telefon raqamingiz *</label>
+                        <input type="tel" id="custPhone" required placeholder="+998 90 123 45 67">
+                    </div>
+                    <div class="form-group">
+                        <label>Yetkazib berish manzili *</label>
+                        <input type="text" id="custAddress" required placeholder="Shahar, tuman, ko‘cha va uy raqami">
+                    </div>
+                    <div class="form-group">
+                        <label>To‘lov turi</label>
+                        <select id="custPayment">
+                            <option value="Naqd pul (Yetkazib berilganda)">Naqd pul (Yetkazib berilganda)</option>
+                            <option value="Uzcard / Humo karta orqali">Uzcard / Humo karta orqali</option>
+                            <option value="Payme / Click">Payme / Click</option>
+                            <option value="Muddatli to‘lov (12 oy)">Muddatli to‘lov (12 oy)</option>
+                        </select>
+                    </div>
+                    <button type="submit" class="btn btn-primary btn-block">Buyurtmani tasdiqlash</button>
+                </form>
+            </div>
+        </div>
+    </div>
+
+    <!-- 4. Telefonlarni Taqqoslash (Compare) Modal Oynasi -->
+    <div class="modal-overlay" id="compareModal">
+        <div class="modal-card modal-xl">
+            <div class="modal-header-bar">
+                <h2><i class='bx bx-git-compare'></i> Smartfonlarni Taqqoslash (Maksimum 3 ta)</h2>
+                <div>
+                    <button class="btn-reset" id="clearCompareBtn">Ro‘yxatni tozalash</button>
+                    <button class="modal-close inline-close" id="closeCompareModal"><i class='bx bx-x'></i></button>
+                </div>
+            </div>
+            <div class="compare-table-wrapper" id="compareContainer">
+                <!-- JS orqali jadval yaratiladi -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Bildirishnoma (Toast Notification) -->
+    <div class="toast-container" id="toastContainer"></div>
+
+    <script src="script.js"></script>
+</body>
+</html>
